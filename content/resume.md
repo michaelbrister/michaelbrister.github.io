@@ -6,13 +6,13 @@ tags: []
 
 ## Michael Brister
 
-Senior DevOps Engineer with 17+ years of experience across systems, networking, and cloud infrastructure, with a primary focus on AWS. I specialize in platform modernization, Terraform-based infrastructure as code, and resilient production systems.
+Staff DevOps Engineer with 17+ years of experience across systems, networking, and cloud infrastructure, with a primary focus on AWS. I specialize in platform modernization, Terraform-based infrastructure as code, and resilient production systems.
 
 Last updated: February 2026
 
 ## Experience
 
-### Senior DevOps Engineer | NeoGenomics Laboratories
+### Staff DevOps Engineer | NeoGenomics Laboratories
 Apr 2024 - Present · Full-time
 
 - Led a cross-functional redesign and migration of the company's primary production website, re-architecting both application and cloud infrastructure to improve performance, stability, and scalability.

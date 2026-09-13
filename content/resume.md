@@ -6,9 +6,18 @@ tags: []
 
 ## Michael Brister
 
-Staff DevOps Engineer with 17+ years of experience across systems, networking, and cloud infrastructure, with a primary focus on AWS. I specialize in platform modernization, Terraform-based infrastructure as code, and resilient production systems.
+Staff DevOps Engineer with 17+ years of experience bridging systems and networking engineering with cloud architecture across AWS and Azure. Leads platform modernization, infrastructure as code, and monitoring initiatives, enabling engineering teams to adopt repeatable deployment and operational practices.
 
-Last updated: February 2026
+Last updated: September 2026
+
+## Core Technical Competencies
+
+| Area | Technologies & Capabilities |
+| --- | --- |
+| Cloud & Systems | AWS, Azure, Amazon ECS, Azure App Service, Docker, Linux, Windows Server, networking |
+| Infrastructure & Automation | Terraform module development, CloudFormation, Ansible, Python |
+| Delivery | Azure DevOps, GitHub Actions, Jenkins, CI/CD, deployment slot swaps |
+| Reliability & Governance | Monitoring strategy, metrics and alerting profiles, Prometheus, incident response, Azure RBAC, engineering mentorship |
 
 ## Experience
 
@@ -17,6 +26,9 @@ Apr 2024 - Present · Full-time
 
 - Led a cross-functional redesign and migration of the company's primary production website, re-architecting both application and cloud infrastructure to improve performance, stability, and scalability.
 - Led modernization of legacy Terraform implementations that required manual fixes, moving teams toward maintainable, codified infrastructure as code.
+- Built reusable Terraform modules for Azure monitoring and alert notifications; rolling out monitoring across Azure Application Gateway, API Management, Logic Apps, Function Apps, and SQL databases.
+- Created alerts for failures, latency, resource utilization, queue depth, and SQL disk usage; continuing to tune alerts and help engineers adopt monitoring practices.
+- Uncovered previously unnoticed Logic App failures, overloaded App Service plans, and missing autoscaling triggers.
 - Refactored Azure DevOps pipelines and replaced in-place deployments with App Service slot swaps, enabling blue/green-style releases and reducing downtime.
 - Built and maintained CI/CD pipelines in Azure DevOps for applications and GitHub Actions for Terraform workflows.
 - Led Azure RBAC and permissions remediation to resolve legacy access issues across subscriptions.
@@ -34,18 +46,9 @@ Jul 2020 - Apr 2024 · Full-time · Remote
 ### Senior Operations Engineer | Sermo
 Feb 2008 - Jun 2020 · Full-time
 
-- Created internal, staging, and production environments for multiple applications on AWS Elastic Container Service (ECS) clusters.
-- Created and maintained fully automated CI/CD pipelines for Docker containers deployed to Amazon ECS using Jenkins pipelines.
-- Used Ansible as a configuration management tool to automate repetitive tasks, deploy critical applications quickly, and proactively manage change.
-- Automated AWS infrastructure creation using AWS CloudFormation.
-- Managed Linux and Windows Server environments in AWS cloud infrastructure.
-- Administered and installed AWS Linux, CentOS, Ubuntu, and Windows Server 2012/2016 systems.
-- Implemented system monitoring and alerting for Linux, Windows, and network infrastructure using Prometheus.
-- Served as an escalation point for IT and network teams.
-
-## Core Skills
-
-For the current skills summary, see the homepage section at [Core Skills](/#core-skills).
+- Built AWS ECS environments and automated Jenkins delivery pipelines for containerized applications across internal, staging, and production environments.
+- Automated infrastructure provisioning with CloudFormation and configuration management with Ansible to support repeatable deployments and operational change.
+- Managed Linux, Windows, and network infrastructure; implemented Prometheus monitoring and alerting and served as an escalation point for IT and network teams.
 
 ## Contact
 

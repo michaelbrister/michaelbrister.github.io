@@ -106,3 +106,62 @@ section.resume-section {
     font-size: 2.5rem;
   }
 }
+
+#projects {
+  margin-top: 2rem;
+  scroll-margin-top: 5rem;
+}
+
+#projects ~ h3 {
+  margin: 1.5rem 0 1rem;
+  font-size: 1.5rem;
+}
+
+#projects ~ p a {
+  color: var(--mb-accent-dark) !important;
+}
+
+#projects ~ p:has(strong) {
+  margin-bottom: 0.25rem;
+}
+
+#projects ~ p em {
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  border-radius: 1rem;
+  background: #ccfbf1;
+  color: #115e59;
+  font: 600 0.8rem/1.5 sans-serif;
+}
+
+@media print {
+  body:has(#Resume) {
+    padding: 0;
+    background: white;
+    font: 10.5pt/1.35 Arial, sans-serif;
+  }
+
+  body:has(#Resume) #sideNav, #Resume h1 {
+    display: none !important;
+  }
+
+  #Resume {
+    display: block !important;
+    padding: 0 !important;
+    border: 0;
+  }
+
+  #Resume h2, #Resume h3 {
+    margin: 10pt 0 4pt;
+    font: bold 13pt/1.2 Arial, sans-serif;
+    break-after: avoid;
+  }
+
+  #Resume #michael-brister {
+    font-size: 20pt;
+  }
+
+  #Resume p, #Resume ul { margin-bottom: 5pt; }
+  #Resume li, #Resume tr { break-inside: avoid; }
+  #Resume td { padding-right: 8pt; }
+}

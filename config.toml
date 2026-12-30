@@ -41,6 +41,10 @@ name = "Resume"
 url = "/resume/"
 
 [[params.customSections]]
+name = "Projects & Training"
+url = "/#projects"
+
+[[params.customSections]]
 name = "Terraform Catalog"
 url = "/terraform-module-catalog/"
 

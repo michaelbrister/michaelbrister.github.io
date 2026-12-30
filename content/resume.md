@@ -8,7 +8,7 @@ tags: []
 
 Staff DevOps Engineer with 17+ years of experience bridging systems and networking engineering with cloud architecture across AWS and Azure. Leads platform modernization, infrastructure as code, and monitoring initiatives, enabling engineering teams to adopt repeatable deployment and operational practices.
 
-Last updated: September 2026
+Last updated: December 2026
 
 ## Core Technical Competencies
 
@@ -53,7 +53,7 @@ Feb 2008 - Jun 2020 · Full-time
 ## Open Source Projects
 
 - Built the [Terraform Module Catalog](https://michaelbrister.github.io/terraform-module-catalog/) to help engineers find reusable modules, review dependencies, and pin module versions.
-
+- Authored hands-on courses on Terraform for [AWS](https://github.com/michaelbrister/terraform-fundamentals-to-production) and [Azure](https://github.com/michaelbrister/terraform-fundamentals-to-production-azure) and on [Docker](https://github.com/michaelbrister/docker-fundamentals-to-production), covering infrastructure governance, software supply chain security, and incident recovery.
 
 ## Contact
 

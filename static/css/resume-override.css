@@ -141,7 +141,7 @@ section.resume-section {
     font: 10.5pt/1.35 Arial, sans-serif;
   }
 
-  body:has(#Resume) #sideNav, #Resume h1 {
+  body:has(#Resume) #sideNav, #Resume h1, #Resume + section {
     display: none !important;
   }
 

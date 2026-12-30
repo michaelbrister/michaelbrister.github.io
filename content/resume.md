@@ -50,6 +50,11 @@ Feb 2008 - Jun 2020 · Full-time
 - Automated infrastructure provisioning with CloudFormation and configuration management with Ansible to support repeatable deployments and operational change.
 - Managed Linux, Windows, and network infrastructure; implemented Prometheus monitoring and alerting and served as an escalation point for IT and network teams.
 
+## Open Source Projects
+
+- Built the [Terraform Module Catalog](https://michaelbrister.github.io/terraform-module-catalog/) to help engineers find reusable modules, review dependencies, and pin module versions.
+
+
 ## Contact
 
 - Email: `mike@mikebrister.com`

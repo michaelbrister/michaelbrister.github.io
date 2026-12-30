@@ -25,6 +25,7 @@ Last updated: December 2026
 Apr 2024 - Present · Full-time
 
 - Led a cross-functional redesign and migration of the company's primary production website, re-architecting both application and cloud infrastructure to improve performance, stability, and scalability.
+- Building the team’s first Azure FinOps reports using Azure Cost Management exports and Apache Superset to give engineers visibility into cloud spending.
 - Led modernization of legacy Terraform implementations that required manual fixes, moving teams toward maintainable, codified infrastructure as code.
 - Built reusable Terraform modules for Azure monitoring and alert notifications; rolling out monitoring across Azure Application Gateway, API Management, Logic Apps, Function Apps, and SQL databases.
 - Created alerts for failures, latency, resource utilization, queue depth, and SQL disk usage; continuing to tune alerts and help engineers adopt monitoring practices.
